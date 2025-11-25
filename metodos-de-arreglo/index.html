@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="../assets/css/index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Todo List</h1>
+    <hr>
+
+    <label>Nueva tarea</label><br>
+    <input type="text" id="nuevaTarea" placeholder="Descripción de la tarea">
+    <button onclick="agregarTarea()">Agregar</button>
+
+    <p><strong>Total:</strong> <span id="total"></span></p>
+    <p><strong>Realizadas:</strong> <span id="realizadas"></span></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tarea</th>
+                <th>Estado</th>
+                <th>Eliminar</th>
+            </tr>
+        </thead>
+        <tbody id="tablaTareas"></tbody>
+    </table>
+</div>
+
+<script src="../assets/js/js-metodos-de-arreglos/index.js"></script>
+</body>
+</html>

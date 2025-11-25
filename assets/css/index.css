@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    background: #eee;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background: #f3f3f3;
+    text-align: left;
+}
+
+.delete-btn {
+    color: red;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
